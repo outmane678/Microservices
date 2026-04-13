@@ -140,7 +140,7 @@ pipeline {
             cleanWs()
         }
         success {
-            echo 'Pipeline succeeded - both services deployed to IIS. [v2]'
+            echo 'Pipeline succeeded - both services deployed to IIS. [v3]'
         }
         failure {
             echo 'Pipeline failed - check stage logs for details.'
