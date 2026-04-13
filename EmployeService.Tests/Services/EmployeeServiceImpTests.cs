@@ -12,7 +12,7 @@ namespace EmployeService.Tests.Services;
 public class EmployeeServiceImpTests : IDisposable
 {
     private const string ConnStr =
-        "Server=10.200.0.222,1433;Database=EmployeeDB;User Id=outmane.elkairi;Password=outmane.elkairi@;TrustServerCertificate=True;";
+        "Server=localhost\\SQLEXPRESS;Database=EmployeeDB;User Id=sa;Password=123456789;TrustServerCertificate=True";
 
     private readonly AppDbContext _context;
     private readonly Mock<IDepartmentAPI> _api;

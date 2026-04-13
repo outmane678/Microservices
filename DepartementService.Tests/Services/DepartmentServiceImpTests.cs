@@ -9,7 +9,7 @@ namespace DepartementService.Tests.Services;
 public class DepartmentServiceImpTests : IDisposable
 {
     private const string ConnStr =
-        "Server=10.200.0.222,1433;Database=DepartmentDB;User Id=outmane.elkairi;Password=outmane.elkairi@;TrustServerCertificate=True;";
+        "Server=localhost\\SQLEXPRESS;Database=DepartmentDB;User Id=sa;Password=123456789;TrustServerCertificate=True;";
 
     private readonly AppDbContext _context;
     private readonly DepartmentServiceImp _sut;
