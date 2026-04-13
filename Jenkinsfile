@@ -19,8 +19,7 @@ pipeline {
 
         stage('Pipeline Info') {
             steps {
-                echo "Build #${env.BUILD_NUMBER} triggered on branch ${env.BRANCH_NAME ?: 'unknown'}"
-                echo "Build timestamp: ${new Date().format('yyyy-MM-dd HH:mm:ss')}"
+                echo "Build #${env.BUILD_NUMBER} on branch: ${env.BRANCH_NAME ?: 'main'}"
                 bat 'dotnet --version'
             }
         }
