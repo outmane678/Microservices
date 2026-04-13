@@ -1,6 +1,7 @@
 pipeline {
     agent any
 
+    // Test push: ajout d'une ligne de commentaire pour valider le commit/push
     triggers {
         githubPush()
     }
@@ -140,7 +141,7 @@ pipeline {
             cleanWs()
         }
         success {
-            echo 'Pipeline succeeded - both services deployed to IIS. [v3]'
+            echo 'Pipeline succeeded - both services deployed to IIS. [v4]'
         }
         failure {
             echo 'Pipeline failed - check stage logs for details.'
